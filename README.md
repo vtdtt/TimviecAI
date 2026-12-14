@@ -39,6 +39,14 @@ uvicorn backend.server:app --port 8000
 Mở `public/index.html`, bấm **Cài đặt AI**, chọn **Server AI tự host**, lưu.
 
 Không chạy server vẫn dùng được: mở `public/index.html` là có **Chế độ Demo** (trả lời theo kịch bản, không phải AI).
+## Chạy public (cần uvicorn và cloudflare)
+---powershell 1
+pip install fastapi uvicorn httpx pydantic
+uvicorn backend.server:app --port 8000
+---powershell 2
+.\cloudflared.exe tunnel --url http://127.0.0.1:8000
+
+
 
 ## Thêm model cho tầng 4
 
