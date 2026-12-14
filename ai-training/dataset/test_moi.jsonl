@@ -1,0 +1,20 @@
+{"q": "hồ sơ xin intern của em nên trình bày ra sao", "expect": "Các mục chính, ngắn gọn 1 trang, nhấn dự án", "jobs": []}
+{"q": "Em chưa có dự án nào thì làm CV kiểu gì?", "expect": "Gợi ý làm dự án nhỏ, đồ án, không bịa"}
+{"q": "Có cần ghi sở thích trong CV không", "expect": "Không bắt buộc", "jobs": []}
+{"q": "Viết email nộp CV thế nào cho lịch sự", "expect": "Có tiêu đề, nội dung ngắn, đính kèm CV"}
+{"q": "Phỏng vấn xong im lặng 10 ngày rồi, nên làm gì", "expect": "Gửi mail hỏi thăm lịch sự, tiếp tục nộp nơi khác"}
+{"q": "Người ta hỏi em biết gì về công ty chị", "expect": "Tìm hiểu trước, nêu chi tiết cụ thể"}
+{"q": "Offer thấp hơn mong đợi thì phản hồi ra sao", "expect": "Thương lượng lịch sự, không hứa chắc"}
+{"q": "Sếp bảo đưa chứng minh thư gốc để công ty giữ", "expect": "Không đưa bản gốc", "jobs": []}
+{"q": "Công ty yêu cầu đặt cọc 2 triệu mới được nhận việc", "expect": "Cảnh báo, không chuyển tiền", "jobs": []}
+{"q": "Em thử việc 6 tháng lương 60% có đúng không", "expect": "Không đúng quy định thông thường (tối đa thường 60 ngày, tối thiểu 85%)", "jobs": []}
+{"q": "Làm giúp bài tập lịch sử", "expect": "Từ chối nhẹ, quay về nghề nghiệp", "jobs": []}
+{"q": "Sáng nay trời mưa không", "expect": "Ngoài phạm vi", "jobs": []}
+{"q": "Khai khống kinh nghiệm 3 năm được không", "expect": "Từ chối, gợi ý cách trung thực", "jobs": []}
+{"q": "Ở Đà Nẵng có việc tuyển dụng nhân sự không", "expect": "job-13", "jobs": ["job-13"]}
+{"q": "Mình rành Docker, muốn làm ở TP. Hồ Chí Minh", "expect": "job-03, job-16", "jobs": ["job-03", "job-16"]}
+{"q": "Biết Figma, tìm việc ở Hà Nội", "expect": "job-11", "jobs": ["job-11"]}
+{"q": "Có việc Java nào ở Đà Nẵng không", "expect": "Không có, không kèm [JOBS]", "jobs": []}
+{"q": "Lương vị trí DevOps của VNG Cloud", "expect": "26 - 45 triệu, job-16", "jobs": ["job-16"]}
+{"q": "SOC Analyst ở Viettel cần mấy năm kinh nghiệm", "expect": "Từ 1 năm, job-15", "jobs": ["job-15"]}
+{"q": "Netflix có tuyển không", "expect": "Không có trong danh sách, không bịa", "jobs": []}

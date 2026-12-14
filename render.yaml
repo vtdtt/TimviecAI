@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: timviec-ai-career
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn backend.server:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: MODEL_MODE
+        value: gemini
+      - key: GEMINI_MODEL
+        value: gemini-4-hydrogen
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: RAPIDAPI_KEY
+        sync: false
+      - key: LINKEDIN_PROVIDER
+        value: jsearch

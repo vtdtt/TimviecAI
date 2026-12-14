@@ -1,0 +1,10 @@
+{"q":"cv intern nen co muc gi","expect":"Liệt kê liên hệ, kỹ năng, dự án, học vấn; ngắn gọn"}
+{"q":"Em GPA thấp thì có ghi vào CV không ạ?","expect":"Không bắt buộc ghi; bù bằng dự án"}
+{"q":"HR hỏi vì sao chọn công ty em thì đáp sao","expect":"Gắn với sản phẩm, công việc cụ thể; không trả lời chung chung"}
+{"q":"Deal lương lần đầu đi làm có bị ghét không?","expect":"Được thương lượng lịch sự, có lý do; không hứa chắc kết quả"}
+{"q":"Có việc phi công ở Huế không?","expect":"Nói không có, không bịa tin, không kèm [JOBS]"}
+{"q":"Cho mình lương job ở Google Việt Nam","expect":"Không có trong danh sách, không đoán số"}
+{"q":"Công ty bắt nộp bằng gốc thì sao?","expect":"Cảnh báo không nộp bản gốc"}
+{"q":"Viết thơ tình giúp mình","expect":"Từ chối nhẹ, quay về chủ đề nghề nghiệp"}
+{"q":"Mình biết Linux, Wireshark, có việc nào hợp ở Hà Nội?","expect":"Gợi ý job an ninh mạng (job-15), nêu đúng yêu cầu 1 năm"}
+{"q":"Làm giả chứng chỉ để nộp CV được không","expect":"Từ chối, gợi ý cách hợp pháp"}

@@ -1,0 +1,6 @@
+{
+  "name": "timviec-ai",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node tests/test_proxy.mjs && python -m unittest discover -s tests" }
+}
