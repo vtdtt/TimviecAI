@@ -24,7 +24,9 @@ from fastapi import FastAPI, HTTPException, Query
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
+from dotenv import load_dotenv
 
+load_dotenv()
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
@@ -145,10 +147,16 @@ if MODEL_MODE not in LLMS:
 bot = Assistant(llm=LLMS[MODEL_MODE])
 
 app = FastAPI(title="TimViec AI & LinkedIn Jobs Server", version="3.0.0")
-# chỉ nhận trang chạy trên máy này (kể cả mở file trực tiếp, origin "null")
-app.add_middleware(CORSMiddleware, allow_origins=["null"],
-                   allow_origin_regex=r"https?://(localhost|127\.0\.0\.1)(:\d+)?",
-                   allow_methods=["GET", "POST"], allow_headers=["*"])
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=[
+        "null",
+        "https://timviecai.onrender.com",
+    ],
+    allow_origin_regex=r"https?://(localhost|127\.0\.0\.1)(:\d+)?",
+    allow_methods=["GET", "POST", "OPTIONS"],
+    allow_headers=["*"],
+)
 
 
 class Message(BaseModel):
